@@ -1,0 +1,14 @@
+import api from "./client";
+export const getPharmacies      = (params) => api.get("/pharmacies/", { params });
+export const getPlans           = ()        => api.get("/subscription-plans/");
+export const getMySubscriptions = ()        => api.get("/subscriptions/");
+export const subscribe          = (data)    => api.post("/subscriptions/", data);
+export const getTransactions    = (params)  => api.get("/transactions/", { params });
+export const getTransactionSummary = (p)    => api.get("/transactions/summary/", { params: p });
+export const getWorkspaces      = ()        => api.get("/workspaces/");
+export const createWorkspace = (data)    => api.post("/workspaces/", data);
+export const updateWorkspace = (id,data) => api.patch(`/workspaces/${id}/`, data);
+export const getUsers           = (params)  => api.get("/users/", { params });
+export const createUser         = (data)    => api.post("/users/", data);
+export const deleteUser         = (id)      => api.delete(`/users/${id}/`);
+export const patchUser          = (id,data) => api.patch(`/users/${id}/`, data);

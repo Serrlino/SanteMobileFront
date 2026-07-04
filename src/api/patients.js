@@ -1,0 +1,12 @@
+import api from "./client";
+export const getPatients     = (params) => api.get("/patients/", { params });
+export const getPatient      = (id)     => api.get(`/patients/${id}/`);
+export const getMedicalRecord = (id)    => api.get(`/patients/${id}/medical-record/`);
+export const getHealthData   = (id, params) => api.get(`/patients/${id}/health-data/`, { params });
+export const postHealthData  = (id, data)   => api.post(`/patients/${id}/health-data/`, data);
+export const getMyHealthData = ()       => api.get("/health-data/");
+export const postMyHealthData = (data)  => api.post("/health-data/", data);
+export const getTreatments   = ()       => api.get("/treatments/");
+export const getDoctors      = (params) => api.get("/doctors/", { params });
+export const getSpecialties  = ()       => api.get("/specialties/");
+export const getDoctorSchedule = (id)  => api.get(`/doctors/${id}/schedule/`);

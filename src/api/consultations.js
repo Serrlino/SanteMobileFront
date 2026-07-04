@@ -1,0 +1,10 @@
+import api from "./client";
+export const getReservations  = ()      => api.get("/reservations/");
+export const createReservation = (d)    => api.post("/reservations/", d);
+export const updateReservation = (id,d) => api.patch(`/reservations/${id}/`, d);
+export const getConsultations  = ()     => api.get("/consultations/");
+export const getConsultation   = (id)   => api.get(`/consultations/${id}/`);
+export const startConsultation = (id)   => api.post(`/consultations/${id}/start/`);
+export const closeConsultation = (id,d) => api.post(`/consultations/${id}/close/`, d);
+export const getMessages       = (id)   => api.get(`/consultations/${id}/messages/`);
+export const sendMessage       = (id,d) => api.post(`/consultations/${id}/messages/`, d);

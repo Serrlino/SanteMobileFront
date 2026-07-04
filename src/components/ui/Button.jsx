@@ -1,0 +1,4 @@
+const V={primary:"bg-teal-700 text-white hover:bg-teal-800 disabled:bg-stone-300 disabled:cursor-not-allowed",secondary:"bg-white text-teal-700 border border-teal-700 hover:bg-teal-50",danger:"bg-orange-600 text-white hover:bg-orange-700",ghost:"text-stone-500 hover:text-stone-800 hover:bg-stone-100"};
+export default function Button({children,onClick,variant="primary",className="",type="button",disabled=false}){
+  return <button type={type} disabled={disabled} onClick={onClick} className={`px-4 py-2 rounded-xl text-sm font-semibold transition-colors ${V[variant]} ${className}`}>{children}</button>;
+}
